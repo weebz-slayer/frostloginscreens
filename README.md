@@ -13,7 +13,7 @@ https://github.com/user-attachments/assets/96ad0168-45f7-49bb-81af-9f26ca65d7ee
 </div>
 
 ## Features
-- 2 animated backgrounds.
+- 3 animated backgrounds.
 - Redesigned character list with name, level and class.
 - Refreshed Characters List with new animated backgrounds for each races.
 - Refreshed and redesigned Characters Creation with animated backgrounds for each races and new layout.
